@@ -55,3 +55,11 @@ Terraform will perform the following actions:
             # (3 unchanged attributes hidden)
         }
 ```
+
+```bash
+# NVA was replaced - fingerprint changed
+ssh-keygen -f "/home/vscode/.ssh/known_hosts" -R "20.107.173.182"
+ssh -i ~/.ssh/ida_rsa.pub admin@20.107.173.182
+
+[Expert@vwan-lab-tf-vwan-nva000001:0]# cat /etc/in-azure 
+# jaguar_opt_main-777-991001869-GW.raw
