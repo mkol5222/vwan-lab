@@ -3,8 +3,7 @@ provider "azurerm" {
 }
 
 module "vwan" {
-  source  = "CheckPointSW/cloudguard-network-security/azure//modules/nva"
-  version = "~> 1.0"
+  source = "git::https://github.com/mkol5222/fork-of-terraform-azure-cloudguard-network-security.git//modules/nva?ref=main"
 
   # Authentication Variables
   authentication_method = "Service Principal"
